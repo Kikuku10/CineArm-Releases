@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "platforms": {
     "macos": {
-      "version": "0.1.53",
-      "notes": "# CineArm 0.1.53\n\n- 所有编辑和实机控制功能免费开放，无需 CineArm 账号或激活。轨迹上传认证已移至设置。\n- 新增十字线辅助相机校准、中英文切换和世界坐标旋转。新增思源黑体，可导入自定义界面字体。\n- 优化悬浮双摇杆、窗口布局记忆和循环播放速度，更新 CR5 显示模型。 CR20A 已从新建项目和内置场景选项移除，旧项目仍可打开。\n- 修复停止后摇杆输入残留、关节点动与连续控制切换、部分 V4 控制器零速度反馈时的点动问题。\n\nMac 包适用于 Apple Silicon 和 macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，含离线 WebView2，未签名。iPad 包需用侧载工具重新签名，支持 iPadOS 15 及以上。本次未做回归。\n\n[产品介绍与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v0.1.53"
+      "version": "1.0.0",
+      "notes": "# CineArm 1.0\n\n- 发布 Mac、Windows 和 iPad 统一版本。\n- 恢复免费版与 Studio 授权，兼容旧账号和已有永久许可。\n- 新增账号内修改密码和邮件找回密码。\n- 修复 iPad 视口高度变化造成的布局问题。\n\n## 免费版与 Studio\n\n免费版无需登录，可编辑、预览、保存和导出项目，也可连接机械臂、使能、手动控制、拖拽示教和使用跟焦。免费项目的实机执行支持每项目 1 条时间线，每条最多 4 个姿态关键帧或节点，超出额度的项目仍可编辑、预览和保存。\n\nStudio 售价 999 元，一次买断、永久更新，解除上述实机执行数量限制。在“偏好设置 → 账号”登录并激活，已有账号和许可可继续使用。\n\n永久许可最多绑定 2 台设备，Mac、Windows、iPad 共用名额。第三台激活时自动替换最早激活的一台。联网验证后最多可离线使用 7 天，反激活设备可释放名额。\n\n## 下载与安装\n\n- Mac 适用于 Apple Silicon，macOS 14 及以上。解压后将 CineArm.app 放入“应用程序”。使用 Apple 开发签名，未做公证。\n- Windows 适用于 x64，安装包包含离线 WebView2 运行库。安装包未签名。\n- iPad 支持 iPadOS 15 及以上，IPA 需通过 Sideloadly / AltStore 等工具重新签名后安装。\n\n本批已完成构建及安装包校验，按要求未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.0.0"
     },
     "windows": {
-      "version": "0.1.53",
-      "notes": "# CineArm 0.1.53\n\n- 所有编辑和实机控制功能免费开放，无需 CineArm 账号或激活。轨迹上传认证已移至设置。\n- 新增十字线辅助相机校准、中英文切换和世界坐标旋转。新增思源黑体，可导入自定义界面字体。\n- 优化悬浮双摇杆、窗口布局记忆和循环播放速度，更新 CR5 显示模型。 CR20A 已从新建项目和内置场景选项移除，旧项目仍可打开。\n- 修复停止后摇杆输入残留、关节点动与连续控制切换、部分 V4 控制器零速度反馈时的点动问题。\n\nMac 包适用于 Apple Silicon 和 macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，含离线 WebView2，未签名。iPad 包需用侧载工具重新签名，支持 iPadOS 15 及以上。本次未做回归。\n\n[产品介绍与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v0.1.53"
+      "version": "1.0.0",
+      "notes": "# CineArm 1.0\n\n- 发布 Mac、Windows 和 iPad 统一版本。\n- 恢复免费版与 Studio 授权，兼容旧账号和已有永久许可。\n- 新增账号内修改密码和邮件找回密码。\n- 修复 iPad 视口高度变化造成的布局问题。\n\n## 免费版与 Studio\n\n免费版无需登录，可编辑、预览、保存和导出项目，也可连接机械臂、使能、手动控制、拖拽示教和使用跟焦。免费项目的实机执行支持每项目 1 条时间线，每条最多 4 个姿态关键帧或节点，超出额度的项目仍可编辑、预览和保存。\n\nStudio 售价 999 元，一次买断、永久更新，解除上述实机执行数量限制。在“偏好设置 → 账号”登录并激活，已有账号和许可可继续使用。\n\n永久许可最多绑定 2 台设备，Mac、Windows、iPad 共用名额。第三台激活时自动替换最早激活的一台。联网验证后最多可离线使用 7 天，反激活设备可释放名额。\n\n## 下载与安装\n\n- Mac 适用于 Apple Silicon，macOS 14 及以上。解压后将 CineArm.app 放入“应用程序”。使用 Apple 开发签名，未做公证。\n- Windows 适用于 x64，安装包包含离线 WebView2 运行库。安装包未签名。\n- iPad 支持 iPadOS 15 及以上，IPA 需通过 Sideloadly / AltStore 等工具重新签名后安装。\n\n本批已完成构建及安装包校验，按要求未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.0.0"
     },
     "ipad": {
-      "version": "0.1.53",
-      "notes": "# CineArm 0.1.53\n\n- 所有编辑和实机控制功能免费开放，无需 CineArm 账号或激活。轨迹上传认证已移至设置。\n- 新增十字线辅助相机校准、中英文切换和世界坐标旋转。新增思源黑体，可导入自定义界面字体。\n- 优化悬浮双摇杆、窗口布局记忆和循环播放速度，更新 CR5 显示模型。 CR20A 已从新建项目和内置场景选项移除，旧项目仍可打开。\n- 修复停止后摇杆输入残留、关节点动与连续控制切换、部分 V4 控制器零速度反馈时的点动问题。\n\nMac 包适用于 Apple Silicon 和 macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，含离线 WebView2，未签名。iPad 包需用侧载工具重新签名，支持 iPadOS 15 及以上。本次未做回归。\n\n[产品介绍与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v0.1.53"
+      "version": "1.0.0",
+      "notes": "# CineArm 1.0\n\n- 发布 Mac、Windows 和 iPad 统一版本。\n- 恢复免费版与 Studio 授权，兼容旧账号和已有永久许可。\n- 新增账号内修改密码和邮件找回密码。\n- 修复 iPad 视口高度变化造成的布局问题。\n\n## 免费版与 Studio\n\n免费版无需登录，可编辑、预览、保存和导出项目，也可连接机械臂、使能、手动控制、拖拽示教和使用跟焦。免费项目的实机执行支持每项目 1 条时间线，每条最多 4 个姿态关键帧或节点，超出额度的项目仍可编辑、预览和保存。\n\nStudio 售价 999 元，一次买断、永久更新，解除上述实机执行数量限制。在“偏好设置 → 账号”登录并激活，已有账号和许可可继续使用。\n\n永久许可最多绑定 2 台设备，Mac、Windows、iPad 共用名额。第三台激活时自动替换最早激活的一台。联网验证后最多可离线使用 7 天，反激活设备可释放名额。\n\n## 下载与安装\n\n- Mac 适用于 Apple Silicon，macOS 14 及以上。解压后将 CineArm.app 放入“应用程序”。使用 Apple 开发签名，未做公证。\n- Windows 适用于 x64，安装包包含离线 WebView2 运行库。安装包未签名。\n- iPad 支持 iPadOS 15 及以上，IPA 需通过 Sideloadly / AltStore 等工具重新签名后安装。\n\n本批已完成构建及安装包校验，按要求未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.0.0"
     }
   }
 }
