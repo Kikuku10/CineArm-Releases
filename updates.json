@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "platforms": {
     "macos": {
-      "version": "1.0.1",
-      "notes": "# CineArm 1.0.1\n\n- 新增手柄逐键校准和本机布局记忆，改善非标准手柄与 Xbox 蓝牙手柄的识别和设置。\n- 新增记录关键帧提示音，更新默认运行错误音效，可在“提示与反馈”中设置。\n- 优化停止状态核验和断开前的现场状态提示，完善控制恢复流程。\n- 修复 Mac 轨迹上传的钥匙串授权与重试流程，改善授权取消后的提示和处理。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。\n\nMac 包适用于 Apple Silicon 和 macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，包含离线 WebView2，未签名。iPad 包需用侧载工具重新签名，支持 iPadOS 15 及以上。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.0.1"
+      "version": "1.1.0",
+      "notes": "# CineArm 1.1\n\n- 新增独立目标关键帧和目标速度曲线，可单独安排注视目标的时间与变化。\n- 新增虚拟摄像机景深和控制轨自动打点，优化焦点与构图预览。\n- 桌面版新增 FreeD 输出，可将镜头位姿发送至 Unreal Engine 预演。\n- 优化时间线合并曲线、速度拉杆、关键帧拖动预览和播放起终点提示。\n- 改善项目排序、存点编辑、退出保存、设备管理与钥匙串恢复。\n- 修复控制柜应答识别、反馈恢复及部分运行状态提示问题。\n\n使用独立目标或虚拟景深的新功能项目，请用 1.1 或更新版本打开。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。Mac 适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 适用于 x64，含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.0"
     },
     "windows": {
-      "version": "1.0.1",
-      "notes": "# CineArm 1.0.1\n\n- 新增手柄逐键校准和本机布局记忆，改善非标准手柄与 Xbox 蓝牙手柄的识别和设置。\n- 新增记录关键帧提示音，更新默认运行错误音效，可在“提示与反馈”中设置。\n- 优化停止状态核验和断开前的现场状态提示，完善控制恢复流程。\n- 修复 Mac 轨迹上传的钥匙串授权与重试流程，改善授权取消后的提示和处理。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。\n\nMac 包适用于 Apple Silicon 和 macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，包含离线 WebView2，未签名。iPad 包需用侧载工具重新签名，支持 iPadOS 15 及以上。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.0.1"
+      "version": "1.1.0",
+      "notes": "# CineArm 1.1\n\n- 新增独立目标关键帧和目标速度曲线，可单独安排注视目标的时间与变化。\n- 新增虚拟摄像机景深和控制轨自动打点，优化焦点与构图预览。\n- 桌面版新增 FreeD 输出，可将镜头位姿发送至 Unreal Engine 预演。\n- 优化时间线合并曲线、速度拉杆、关键帧拖动预览和播放起终点提示。\n- 改善项目排序、存点编辑、退出保存、设备管理与钥匙串恢复。\n- 修复控制柜应答识别、反馈恢复及部分运行状态提示问题。\n\n使用独立目标或虚拟景深的新功能项目，请用 1.1 或更新版本打开。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。Mac 适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 适用于 x64，含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.0"
     },
     "ipad": {
-      "version": "1.0.1",
-      "notes": "# CineArm 1.0.1\n\n- 新增手柄逐键校准和本机布局记忆，改善非标准手柄与 Xbox 蓝牙手柄的识别和设置。\n- 新增记录关键帧提示音，更新默认运行错误音效，可在“提示与反馈”中设置。\n- 优化停止状态核验和断开前的现场状态提示，完善控制恢复流程。\n- 修复 Mac 轨迹上传的钥匙串授权与重试流程，改善授权取消后的提示和处理。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。\n\nMac 包适用于 Apple Silicon 和 macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，包含离线 WebView2，未签名。iPad 包需用侧载工具重新签名，支持 iPadOS 15 及以上。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.0.1"
+      "version": "1.1.0",
+      "notes": "# CineArm 1.1\n\n- 新增独立目标关键帧和目标速度曲线，可单独安排注视目标的时间与变化。\n- 新增虚拟摄像机景深和控制轨自动打点，优化焦点与构图预览。\n- 桌面版新增 FreeD 输出，可将镜头位姿发送至 Unreal Engine 预演。\n- 优化时间线合并曲线、速度拉杆、关键帧拖动预览和播放起终点提示。\n- 改善项目排序、存点编辑、退出保存、设备管理与钥匙串恢复。\n- 修复控制柜应答识别、反馈恢复及部分运行状态提示问题。\n\n使用独立目标或虚拟景深的新功能项目，请用 1.1 或更新版本打开。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。Mac 适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 适用于 x64，含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.0"
     }
   }
 }
