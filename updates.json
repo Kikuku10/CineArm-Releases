@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "platforms": {
     "macos": {
-      "version": "1.1.0",
-      "notes": "# CineArm 1.1\n\n- 新增独立目标关键帧和目标速度曲线，可单独安排注视目标的时间与变化。\n- 新增虚拟摄像机景深和控制轨自动打点，优化焦点与构图预览。\n- 桌面版新增 FreeD 输出，可将镜头位姿发送至 Unreal Engine 预演。\n- 优化时间线合并曲线、速度拉杆、关键帧拖动预览和播放起终点提示。\n- 改善项目排序、存点编辑、退出保存、设备管理与钥匙串恢复。\n- 修复控制柜应答识别、反馈恢复及部分运行状态提示问题。\n\n使用独立目标或虚拟景深的新功能项目，请用 1.1 或更新版本打开。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。Mac 适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 适用于 x64，含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.0"
+      "version": "1.1.1",
+      "notes": "# CineArm 1.1.1\n\n- 优化轨迹计算、采样传输和缓存复用，减少编辑时的重复计算。\n- 优化姿态点拖动的连续预览和速度曲线的即时反馈。\n- 改善目标、跟焦关键帧拖动时的时间标签，支持播放头吸附到独立跟焦点。\n- 修复朝向目标运动的停止时刻匹配问题，保留准确的时间线停点。\n- 改善 Sony 相机控制、触摸对焦、断连及操作结果提示。\n- 修复偏好设置搜索无法直达轨迹上传设置的问题。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。\n\nMac 包适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，包含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.1"
     },
     "windows": {
-      "version": "1.1.0",
-      "notes": "# CineArm 1.1\n\n- 新增独立目标关键帧和目标速度曲线，可单独安排注视目标的时间与变化。\n- 新增虚拟摄像机景深和控制轨自动打点，优化焦点与构图预览。\n- 桌面版新增 FreeD 输出，可将镜头位姿发送至 Unreal Engine 预演。\n- 优化时间线合并曲线、速度拉杆、关键帧拖动预览和播放起终点提示。\n- 改善项目排序、存点编辑、退出保存、设备管理与钥匙串恢复。\n- 修复控制柜应答识别、反馈恢复及部分运行状态提示问题。\n\n使用独立目标或虚拟景深的新功能项目，请用 1.1 或更新版本打开。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。Mac 适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 适用于 x64，含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.0"
+      "version": "1.1.1",
+      "notes": "# CineArm 1.1.1\n\n- 优化轨迹计算、采样传输和缓存复用，减少编辑时的重复计算。\n- 优化姿态点拖动的连续预览和速度曲线的即时反馈。\n- 改善目标、跟焦关键帧拖动时的时间标签，支持播放头吸附到独立跟焦点。\n- 修复朝向目标运动的停止时刻匹配问题，保留准确的时间线停点。\n- 改善 Sony 相机控制、触摸对焦、断连及操作结果提示。\n- 修复偏好设置搜索无法直达轨迹上传设置的问题。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。\n\nMac 包适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，包含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.1"
     },
     "ipad": {
-      "version": "1.1.0",
-      "notes": "# CineArm 1.1\n\n- 新增独立目标关键帧和目标速度曲线，可单独安排注视目标的时间与变化。\n- 新增虚拟摄像机景深和控制轨自动打点，优化焦点与构图预览。\n- 桌面版新增 FreeD 输出，可将镜头位姿发送至 Unreal Engine 预演。\n- 优化时间线合并曲线、速度拉杆、关键帧拖动预览和播放起终点提示。\n- 改善项目排序、存点编辑、退出保存、设备管理与钥匙串恢复。\n- 修复控制柜应答识别、反馈恢复及部分运行状态提示问题。\n\n使用独立目标或虚拟景深的新功能项目，请用 1.1 或更新版本打开。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。Mac 适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 适用于 x64，含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.0"
+      "version": "1.1.1",
+      "notes": "# CineArm 1.1.1\n\n- 优化轨迹计算、采样传输和缓存复用，减少编辑时的重复计算。\n- 优化姿态点拖动的连续预览和速度曲线的即时反馈。\n- 改善目标、跟焦关键帧拖动时的时间标签，支持播放头吸附到独立跟焦点。\n- 修复朝向目标运动的停止时刻匹配问题，保留准确的时间线停点。\n- 改善 Sony 相机控制、触摸对焦、断连及操作结果提示。\n- 修复偏好设置搜索无法直达轨迹上传设置的问题。\n\nMac、Windows、iPad 同步更新，免费版与 Studio 沿用 1.0 授权规则。\n\nMac 包适用于 Apple Silicon、macOS 14 及以上，使用开发签名，未公证。Windows 包适用于 x64，包含离线 WebView2，未签名。iPad 支持 iPadOS 15 及以上，IPA 需经侧载工具重新签名安装。本次未做回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.1"
     }
   }
 }
