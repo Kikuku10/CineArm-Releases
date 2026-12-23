@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "platforms": {
     "macos": {
-      "version": "1.1.6",
-      "notes": "# CineArm 1.1.6\n\n- 优化 V3 控制恢复、清警后的运动队列恢复操作，以及相关提示和诊断。\n- 统一 1 秒以内短运镜的执行处理，改善短距离回点与定位。\n- 末端按键新增独立启用开关，默认关闭，使用前请在设置中启用并保存。\n- 新增恢复全部默认偏好设置入口，优化界面显示和新增关键帧默认设置。\n- 改善检查器连续控制、停止确认和监看偏好处理。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.6"
+      "version": "1.2.0",
+      "notes": "# CineArm 1.2\n\n- 新增目标驱动跟焦，可随镜头与目标的距离安排对焦。\n- 新增基于相机运动的自动时间分配，改善路径节奏和速度编辑。\n- iPad 新增原生手柄输入和基线采集支持。\n- 优化相机、镜头和负载的三维预览、包围面编辑及碰撞显示。\n- 改善三维目标拖动预览、节点圆弧端点编辑和横滚连续性。\n- 修复负载预览加载和运动规划失败提示等问题。\n\n使用自动时间等新功能保存的项目，请使用 1.2 或更新版本打开。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.0"
     },
     "windows": {
-      "version": "1.1.6",
-      "notes": "# CineArm 1.1.6\n\n- 优化 V3 控制恢复、清警后的运动队列恢复操作，以及相关提示和诊断。\n- 统一 1 秒以内短运镜的执行处理，改善短距离回点与定位。\n- 末端按键新增独立启用开关，默认关闭，使用前请在设置中启用并保存。\n- 新增恢复全部默认偏好设置入口，优化界面显示和新增关键帧默认设置。\n- 改善检查器连续控制、停止确认和监看偏好处理。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.6"
+      "version": "1.2.0",
+      "notes": "# CineArm 1.2\n\n- 新增目标驱动跟焦，可随镜头与目标的距离安排对焦。\n- 新增基于相机运动的自动时间分配，改善路径节奏和速度编辑。\n- iPad 新增原生手柄输入和基线采集支持。\n- 优化相机、镜头和负载的三维预览、包围面编辑及碰撞显示。\n- 改善三维目标拖动预览、节点圆弧端点编辑和横滚连续性。\n- 修复负载预览加载和运动规划失败提示等问题。\n\n使用自动时间等新功能保存的项目，请使用 1.2 或更新版本打开。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.0"
     },
     "ipad": {
-      "version": "1.1.6",
-      "notes": "# CineArm 1.1.6\n\n- 优化 V3 控制恢复、清警后的运动队列恢复操作，以及相关提示和诊断。\n- 统一 1 秒以内短运镜的执行处理，改善短距离回点与定位。\n- 末端按键新增独立启用开关，默认关闭，使用前请在设置中启用并保存。\n- 新增恢复全部默认偏好设置入口，优化界面显示和新增关键帧默认设置。\n- 改善检查器连续控制、停止确认和监看偏好处理。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.1.6"
+      "version": "1.2.0",
+      "notes": "# CineArm 1.2\n\n- 新增目标驱动跟焦，可随镜头与目标的距离安排对焦。\n- 新增基于相机运动的自动时间分配，改善路径节奏和速度编辑。\n- iPad 新增原生手柄输入和基线采集支持。\n- 优化相机、镜头和负载的三维预览、包围面编辑及碰撞显示。\n- 改善三维目标拖动预览、节点圆弧端点编辑和横滚连续性。\n- 修复负载预览加载和运动规划失败提示等问题。\n\n使用自动时间等新功能保存的项目，请使用 1.2 或更新版本打开。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.0"
     }
   }
 }
