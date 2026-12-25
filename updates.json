@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "platforms": {
     "macos": {
-      "version": "1.2.2",
-      "notes": "# CineArm 1.2.2\n\n- 新增拖拽示教和轨迹回放快捷操作，优化快捷键设置与状态提示。\n- 改善时间线音频与正向实机、虚拟播放的同步。\n- 优化跟焦百分比曲线、缓动手柄，以及负载编辑的撤销操作。\n- 改善基线采集恢复、时间线预设和手柄映射交互。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.2"
+      "version": "1.2.3",
+      "notes": "# CineArm 1.2.3\n\n- 新增默认区间速度预设和监看延迟设置，改善新建时间线与监看体验。\n- 完善使能、恢复控制和停止核验的过程提示。\n- 修复自由控制、精准微调自然结束时的状态核对与提示问题。\n- 优化偏好设置、时间线和控制面板的交互文案。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.3"
     },
     "windows": {
-      "version": "1.2.2",
-      "notes": "# CineArm 1.2.2\n\n- 新增拖拽示教和轨迹回放快捷操作，优化快捷键设置与状态提示。\n- 改善时间线音频与正向实机、虚拟播放的同步。\n- 优化跟焦百分比曲线、缓动手柄，以及负载编辑的撤销操作。\n- 改善基线采集恢复、时间线预设和手柄映射交互。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.2"
+      "version": "1.2.3",
+      "notes": "# CineArm 1.2.3\n\n- 新增默认区间速度预设和监看延迟设置，改善新建时间线与监看体验。\n- 完善使能、恢复控制和停止核验的过程提示。\n- 修复自由控制、精准微调自然结束时的状态核对与提示问题。\n- 优化偏好设置、时间线和控制面板的交互文案。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.3"
     },
     "ipad": {
-      "version": "1.2.2",
-      "notes": "# CineArm 1.2.2\n\n- 新增拖拽示教和轨迹回放快捷操作，优化快捷键设置与状态提示。\n- 改善时间线音频与正向实机、虚拟播放的同步。\n- 优化跟焦百分比曲线、缓动手柄，以及负载编辑的撤销操作。\n- 改善基线采集恢复、时间线预设和手柄映射交互。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.2"
+      "version": "1.2.3",
+      "notes": "# CineArm 1.2.3\n\n- 新增默认区间速度预设和监看延迟设置，改善新建时间线与监看体验。\n- 完善使能、恢复控制和停止核验的过程提示。\n- 修复自由控制、精准微调自然结束时的状态核对与提示问题。\n- 优化偏好设置、时间线和控制面板的交互文案。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.3"
     }
   }
 }
