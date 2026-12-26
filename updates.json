@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "platforms": {
     "macos": {
-      "version": "1.2.4",
-      "notes": "# CineArm 1.2.4\n\n- 改善网络中断后的监看重连与控制会话恢复。\n- 新增明确的停止重试和恢复入口，完善停止回执的保存与核验。\n- 加强 V4 速度应答和恢复倍率检查，改善相关状态提示。\n- 修复每个项目的机械臂机型选择保存问题。\n- 优化轨迹自动时间与时间边界校验。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.4"
+      "version": "1.2.5",
+      "notes": "## 更新内容\n\n- 新增虚拟机械臂三维拖动控制，方便调整位置和旋转。\n- 优化虚拟相机和机械臂设置切换时的过渡与视图状态。\n- 将负载确认整合至机械臂管理窗口，完善相机安装方向显示。\n- 合并重复运行提示，简化诊断历史。\n- 调整弹窗布局与负载设置交互。\n\n## 下载与安装\n\n- Mac：适用于 Apple Silicon、macOS 14 及以上，解压后将 CineArm.app 放入“应用程序”。\n- Windows：适用于 x64，运行安装程序，包含离线 WebView2 运行库。\n- iPad：适用于 iPadOS 15 及以上，提供侧载 IPA，需使用自己的 Apple ID 重新签名后安装。\n\n本次按要求未运行回归测试。Mac 包未做 Apple 公证，Windows 包未做发行者签名。\n\nCineArm 为闭源软件。产品介绍与使用指南请查看[官网 cinearm.top](https://cinearm.top)。\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.5"
     },
     "windows": {
-      "version": "1.2.4",
-      "notes": "# CineArm 1.2.4\n\n- 改善网络中断后的监看重连与控制会话恢复。\n- 新增明确的停止重试和恢复入口，完善停止回执的保存与核验。\n- 加强 V4 速度应答和恢复倍率检查，改善相关状态提示。\n- 修复每个项目的机械臂机型选择保存问题。\n- 优化轨迹自动时间与时间边界校验。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.4"
+      "version": "1.2.5",
+      "notes": "## 更新内容\n\n- 新增虚拟机械臂三维拖动控制，方便调整位置和旋转。\n- 优化虚拟相机和机械臂设置切换时的过渡与视图状态。\n- 将负载确认整合至机械臂管理窗口，完善相机安装方向显示。\n- 合并重复运行提示，简化诊断历史。\n- 调整弹窗布局与负载设置交互。\n\n## 下载与安装\n\n- Mac：适用于 Apple Silicon、macOS 14 及以上，解压后将 CineArm.app 放入“应用程序”。\n- Windows：适用于 x64，运行安装程序，包含离线 WebView2 运行库。\n- iPad：适用于 iPadOS 15 及以上，提供侧载 IPA，需使用自己的 Apple ID 重新签名后安装。\n\n本次按要求未运行回归测试。Mac 包未做 Apple 公证，Windows 包未做发行者签名。\n\nCineArm 为闭源软件。产品介绍与使用指南请查看[官网 cinearm.top](https://cinearm.top)。\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.5"
     },
     "ipad": {
-      "version": "1.2.4",
-      "notes": "# CineArm 1.2.4\n\n- 改善网络中断后的监看重连与控制会话恢复。\n- 新增明确的停止重试和恢复入口，完善停止回执的保存与核验。\n- 加强 V4 速度应答和恢复倍率检查，改善相关状态提示。\n- 修复每个项目的机械臂机型选择保存问题。\n- 优化轨迹自动时间与时间边界校验。\n\nMac 适用于 Apple Silicon 和 macOS 14 及以上，采用开发签名，未公证。Windows x64 安装包含离线 WebView2，未签名。iPad IPA 支持 iPadOS 15 及以上，需重新签名后侧载。\n\n本次完成三端构建与验包，按要求跳过回归测试。\n\n[官网与使用指南](https://cinearm.top)\n",
-      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.4"
+      "version": "1.2.5",
+      "notes": "## 更新内容\n\n- 新增虚拟机械臂三维拖动控制，方便调整位置和旋转。\n- 优化虚拟相机和机械臂设置切换时的过渡与视图状态。\n- 将负载确认整合至机械臂管理窗口，完善相机安装方向显示。\n- 合并重复运行提示，简化诊断历史。\n- 调整弹窗布局与负载设置交互。\n\n## 下载与安装\n\n- Mac：适用于 Apple Silicon、macOS 14 及以上，解压后将 CineArm.app 放入“应用程序”。\n- Windows：适用于 x64，运行安装程序，包含离线 WebView2 运行库。\n- iPad：适用于 iPadOS 15 及以上，提供侧载 IPA，需使用自己的 Apple ID 重新签名后安装。\n\n本次按要求未运行回归测试。Mac 包未做 Apple 公证，Windows 包未做发行者签名。\n\nCineArm 为闭源软件。产品介绍与使用指南请查看[官网 cinearm.top](https://cinearm.top)。\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.5"
     }
   }
 }
