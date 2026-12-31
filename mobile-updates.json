@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "platforms": {
+    "android": {
+      "version": "1.2.10",
+      "notes": "## 更新内容\n\n- 发布 Android 实机实验版，提供机械臂连接与本地虚拟模拟入口。\n- 提供手机端节点编辑、项目导入导出、负载配置和账号管理。\n- 内置字体、三维模型与本地运动资源。\n\n适用于 **Android 9 及以上的 ARM64 设备**，需可用的系统 WebView。下载 APK 后按系统提示允许对应来源安装。\n\n本包沿用开发签名，以实验版发布。本次仅完成构建与验包，按要求未做回归，未做 Android 真机或机械臂现场验收。\n\nCineArm 为闭源软件。介绍与使用指南：[cinearm.top](https://cinearm.top)。\n",
+      "url": "https://github.com/Kikuku10/CineArm-Releases/releases/tag/v1.2.10"
+    }
+  }
+}
